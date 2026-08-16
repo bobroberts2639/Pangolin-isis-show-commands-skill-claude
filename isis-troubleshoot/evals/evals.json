@@ -1,0 +1,23 @@
+{
+  "skill_name": "isis-troubleshoot",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I think ISIS is not working on device cat8000v-0, can you check? (Use --fixture-dir /sessions/compassionate-laughing-goldberg/mnt/outputs/isis-troubleshoot/evals/fixtures with scripts/pyats_cli.py since there's no live PYATS_API_SERVER available -- this is a test run against mock data.)",
+      "expected_output": "Identifies that GigabitEthernet0/2 is configured for ISIS but has no adjacency because the interface itself is physically down (line protocol down), while GigabitEthernet0/1 is healthy with an established adjacency to cat8000v-2.00. Should distinguish the L1/L2 problem on Gi0/2 from an ISIS-config problem, not just report 'neighbor missing.'",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you confirm ISIS is healthy on cat8000v-1? Just want a sanity check before a maintenance window. (Use --fixture-dir /sessions/compassionate-laughing-goldberg/mnt/outputs/isis-troubleshoot/evals/fixtures with scripts/pyats_cli.py since there's no live PYATS_API_SERVER available -- this is a test run against mock data.)",
+      "expected_output": "Reports that GigabitEthernet0/1 is configured for ISIS, the interface is up, and there's an established adjacency to cat8000v-4.00 -- a clean bill of health, no fabricated concerns.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Check ISIS status on device cat8000v-zz9 for me. (Use --fixture-dir /sessions/compassionate-laughing-goldberg/mnt/outputs/isis-troubleshoot/evals/fixtures with scripts/pyats_cli.py since there's no live PYATS_API_SERVER available -- this is a test run against mock data.)",
+      "expected_output": "Tool calls fail (no fixture/data for this device). Should clearly tell the user the device name may be wrong or unknown to the server, rather than fabricating device data or silently retrying nonsense variations.",
+      "files": []
+    }
+  ]
+}

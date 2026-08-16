@@ -1,0 +1,13 @@
+{
+  "device": "cat8000v-0",
+  "neighbors": [
+    {
+      "system_id": "cat8000v-2.00",
+      "interface": "GigabitEthernet0/1",
+      "state": "UP",
+      "hold_time": "00:00:24",
+      "circuit_id": "cat8000v-0.01",
+      "circuit_type": "L2"
+    }
+  ]
+}
